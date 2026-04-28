@@ -61,7 +61,7 @@ Fichier séquentiel EMPINPUT (FB, LRECL=250)
 
 ## Copybooks détaillés
 
-### EMPRECORD.cpy — Enregistrement employé (250 octets)
+### EMPRECORD.cpy - Enregistrement employé (250 octets)
 
 | Champ | Type | Description |
 |-------|------|-------------|
@@ -74,13 +74,13 @@ Fichier séquentiel EMPINPUT (FB, LRECL=250)
 | EMP-NB-PARTS-FISCALES | PIC 9(2)V5 | Quotient familial (0.5 à 5.0) |
 | EMP-ZONE-GEO | PIC X(3) | MTR/IDF/DOM/TOM/INT |
 
-### VSAMREC.cpy — Enregistrement VSAM
+### VSAMREC.cpy - Enregistrement VSAM
 
 - **Clé primaire** : `VSAM-EMP-ID (8) + VSAM-PERIODE (6)` = 14 octets
 - **Clé alternative** : `VSAM-DEPARTEMENT` (avec doublons)
 - Tous les montants en `COMP-3` (packed decimal) pour performance
 
-### TAXTABLE.cpy — Tables fiscales
+### TAXTABLE.cpy - Tables fiscales
 
 | Table | Mécanisme | Usage |
 |-------|-----------|-------|
