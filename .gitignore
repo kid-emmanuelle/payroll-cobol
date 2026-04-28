@@ -1,0 +1,35 @@
+# COBOL compiled output
+*.obj
+*.lst
+*.map
+*.xref
+
+# Load modules / executables
+loadlib/
+*.load
+
+# Mainframe transfer artifacts
+*.bin
+*.ebcdic
+
+# VSAM exports / data files
+data/*.dat
+data/*.vsam
+data/*.seq
+
+# Generated reports (runtime output)
+reports/
+
+# Editor/IDE temp files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# JCL spool output
+*.spool
+*.jcl.out
+
+# Log files
+*.log
